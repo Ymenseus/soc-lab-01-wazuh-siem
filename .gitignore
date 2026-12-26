@@ -1,0 +1,40 @@
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Visual Studio Code settings
+.vscode/
+
+# Raw security logs
+*.log
+*.evtx
+archives.json
+alerts.json
+
+# Credentials and environment variables
+.env
+.env.*
+credentials.txt
+passwords.txt
+
+# Private keys and certificates
+*.pem
+*.key
+*.pfx
+*.p12
+client.keys
+
+# Wazuh sensitive configuration
+authd.pass
+wazuh-install-files.tar
+wazuh-passwords.txt
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.backup
+
+# Private and unreviewed evidence
+private/
+raw-logs/
