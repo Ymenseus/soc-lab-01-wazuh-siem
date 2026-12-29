@@ -116,7 +116,7 @@ and progressively build upon each other.
 - **Lab 1 — SIEM Deployment and Endpoint Monitoring**. I established the monitoring infrastructure and validated
   log collection.
 
-- **Lab 2 — Detection Engineering**. I developed custom Wazuh detection rules, tested event
+- **[Lab 2 — Detection Engineering](https://github.com/Ymenseus/soc-lab-02-detection-engineering)**. I developed custom Wazuh detection rules, tested event
   correlation, and refined detection logic.
 
 - **Lab 3 — Incident Investigation and Threat Hunting**. I investigated alerts, reconstructed event timelines,
