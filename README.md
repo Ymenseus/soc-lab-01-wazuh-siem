@@ -119,5 +119,5 @@ and progressively build upon each other.
 - **[Lab 2 — Detection Engineering](https://github.com/Ymenseus/soc-lab-02-detection-engineering)**. I developed custom Wazuh detection rules, tested event
   correlation, and refined detection logic.
 
-- **Lab 3 — Incident Investigation and Threat Hunting**. I investigated alerts, reconstructed event timelines,
+- **[Lab 3 — Incident Investigation and Threat Hunting](https://github.com/Ymenseus/soc-lab-03-incident-investigation)**. I investigated alerts, reconstructed event timelines,
   analyzed process relationships, and tuned rules to reduce false positives.
